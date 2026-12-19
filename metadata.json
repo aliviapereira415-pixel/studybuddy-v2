@@ -1,0 +1,7 @@
+{
+  "name": "StudyBuddy",
+  "description": "Fun, simple study sessions for kids with interactive lessons, quizzes, flashcards, a focus timer, and PDF highlights.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
